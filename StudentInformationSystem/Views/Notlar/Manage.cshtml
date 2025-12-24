@@ -1,0 +1,64 @@
+﻿@model StudentInformationSystem.ViewModels.NotGirisVM
+
+@{
+    ViewData["Title"] = "Not Girişi";
+}
+
+<h2>Not Girişi</h2>
+
+@if (TempData["Ok"] is not null)
+{
+    <div class="alert alert-success">@TempData["Ok"]</div>
+}
+
+<div class="mb-3">
+    <div><strong>Ders:</strong> @Model.DersAd</div>
+    <div><strong>Fakülte/Bölüm:</strong> @Model.FakulteAd / @Model.BolumAd</div>
+    <div><strong>Dönem:</strong> @Model.Yil / @Model.Yariyil</div>
+</div>
+
+<form asp-action="Save" method="post">
+    @Html.AntiForgeryToken()
+
+    <input type="hidden" asp-for="DersID" />
+    <input type="hidden" asp-for="Yil" />
+    <input type="hidden" asp-for="Yariyil" />
+
+    <div asp-validation-summary="All" class="text-danger"></div>
+
+    <div class="table-responsive">
+        <table class="table table-striped align-middle">
+            <thead>
+                <tr>
+                    <th>Öğrenci</th>
+                    <th>Fakülte</th>
+                    <th>Bölüm</th>
+                    <th style="width:140px;">Vize</th>
+                    <th style="width:140px;">Final</th>
+                </tr>
+            </thead>
+            <tbody>
+                @for (int i = 0; i < Model.Rows.Count; i++)
+                {
+                    <tr>
+                        <td>
+                            <div><strong>@Model.Rows[i].OgrenciID</strong> - @Model.Rows[i].OgrenciAdSoyad</div>
+                            <input type="hidden" asp-for="Rows[i].OgrenciID" />
+                        </td>
+                        <td>@Model.Rows[i].FakulteAd</td>
+                        <td>@Model.Rows[i].BolumAd</td>
+                        <td>
+                            <input class="form-control" asp-for="Rows[i].Vize" type="number" min="0" max="100" />
+                        </td>
+                        <td>
+                            <input class="form-control" asp-for="Rows[i].Final" type="number" min="0" max="100" />
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+
+    <button class="btn btn-primary" type="submit">Kaydet</button>
+    <a class="btn btn-secondary" asp-action="Index">Geri</a>
+</form>

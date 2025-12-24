@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\elifs\\source\\repos\\StudentInformationSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0CDBAA07-F759-4E91-9F69-F4E2949A3A83}|StudentInformationSystem\\StudentInformationSystem.csproj|c:\\users\\elifs\\source\\repos\\studentinformationsystem\\studentinformationsystem\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0CDBAA07-F759-4E91-9F69-F4E2949A3A83}|StudentInformationSystem\\StudentInformationSystem.csproj|solutionrelative:studentinformationsystem\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0CDBAA07-F759-4E91-9F69-F4E2949A3A83}|StudentInformationSystem\\StudentInformationSystem.csproj|c:\\users\\elifs\\source\\repos\\studentinformationsystem\\studentinformationsystem\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0CDBAA07-F759-4E91-9F69-F4E2949A3A83}|StudentInformationSystem\\StudentInformationSystem.csproj|solutionrelative:studentinformationsystem\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0CDBAA07-F759-4E91-9F69-F4E2949A3A83}|StudentInformationSystem\\StudentInformationSystem.csproj|c:\\users\\elifs\\source\\repos\\studentinformationsystem\\studentinformationsystem\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0CDBAA07-F759-4E91-9F69-F4E2949A3A83}|StudentInformationSystem\\StudentInformationSystem.csproj|solutionrelative:studentinformationsystem\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0CDBAA07-F759-4E91-9F69-F4E2949A3A83}|StudentInformationSystem\\StudentInformationSystem.csproj|c:\\users\\elifs\\source\\repos\\studentinformationsystem\\studentinformationsystem\\views\\notlar\\manage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0CDBAA07-F759-4E91-9F69-F4E2949A3A83}|StudentInformationSystem\\StudentInformationSystem.csproj|solutionrelative:studentinformationsystem\\views\\notlar\\manage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0CDBAA07-F759-4E91-9F69-F4E2949A3A83}|StudentInformationSystem\\StudentInformationSystem.csproj|c:\\users\\elifs\\source\\repos\\studentinformationsystem\\studentinformationsystem\\views\\notlar\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0CDBAA07-F759-4E91-9F69-F4E2949A3A83}|StudentInformationSystem\\StudentInformationSystem.csproj|solutionrelative:studentinformationsystem\\views\\notlar\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\elifs\\source\\repos\\StudentInformationSystem\\StudentInformationSystem\\appsettings.json",
+              "RelativeDocumentMoniker": "StudentInformationSystem\\appsettings.json",
+              "ToolTip": "C:\\Users\\elifs\\source\\repos\\StudentInformationSystem\\StudentInformationSystem\\appsettings.json",
+              "RelativeToolTip": "StudentInformationSystem\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-23T15:21:08.519Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\elifs\\source\\repos\\StudentInformationSystem\\StudentInformationSystem\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "StudentInformationSystem\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\elifs\\source\\repos\\StudentInformationSystem\\StudentInformationSystem\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "StudentInformationSystem\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAF0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-21T18:14:17.925Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\elifs\\source\\repos\\StudentInformationSystem\\StudentInformationSystem\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "StudentInformationSystem\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\elifs\\source\\repos\\StudentInformationSystem\\StudentInformationSystem\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "StudentInformationSystem\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-21T18:14:06.581Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Manage.cshtml",
+              "DocumentMoniker": "C:\\Users\\elifs\\source\\repos\\StudentInformationSystem\\StudentInformationSystem\\Views\\Notlar\\Manage.cshtml",
+              "RelativeDocumentMoniker": "StudentInformationSystem\\Views\\Notlar\\Manage.cshtml",
+              "ToolTip": "C:\\Users\\elifs\\source\\repos\\StudentInformationSystem\\StudentInformationSystem\\Views\\Notlar\\Manage.cshtml",
+              "RelativeToolTip": "StudentInformationSystem\\Views\\Notlar\\Manage.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-21T18:12:58.994Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\elifs\\source\\repos\\StudentInformationSystem\\StudentInformationSystem\\Views\\Notlar\\Index.cshtml",
+              "RelativeDocumentMoniker": "StudentInformationSystem\\Views\\Notlar\\Index.cshtml",
+              "ToolTip": "C:\\Users\\elifs\\source\\repos\\StudentInformationSystem\\StudentInformationSystem\\Views\\Notlar\\Index.cshtml",
+              "RelativeToolTip": "StudentInformationSystem\\Views\\Notlar\\Index.cshtml",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAIwCIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-21T18:12:38.666Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

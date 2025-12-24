@@ -1,0 +1,24 @@
+﻿@{
+    ViewData["Title"] = "Listeleme & Sorgular";
+}
+
+<h2>Listeleme & Sorgular</h2>
+
+<div class="row">
+    <div class="col-md-6">
+        <form asp-action="Go" method="post">
+            @Html.AntiForgeryToken()
+
+            <div class="mb-3">
+                <label class="form-label">Rapor Seç</label>
+                <select class="form-select" name="rapor" required>
+                    <option value="" selected disabled>-- Seçiniz --</option>
+                    <option value="ogrenci">Öğrenci numarasına göre dersleri listele</option>
+                    <option value="donem">Döneme göre ders seçen öğrenci sayısı</option>
+                </select>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Devam</button>
+        </form>
+    </div>
+</div>

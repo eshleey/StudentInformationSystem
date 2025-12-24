@@ -1,0 +1,97 @@
+﻿@{
+    ViewData["Title"] = "Ana Sayfa";
+}
+
+<style>
+    .home-wrap {
+        min-height: calc(100vh - 40px);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 24px 12px;
+    }
+
+    .home-panel {
+        width: 740px;
+        max-width: 100%;
+        border: 1px solid rgba(0,0,0,.15);
+        border-radius: 16px;
+        padding: 28px;
+        box-shadow: 0 10px 30px rgba(0,0,0,.08);
+        background: #fff;
+    }
+
+    .home-title {
+        font-size: 28px;
+        font-weight: 700;
+        letter-spacing: .2px;
+        margin-bottom: 6px;
+    }
+
+    .home-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .home-card {
+        border: 1px solid rgba(0,0,0,.12);
+        border-radius: 14px;
+        padding: 16px 16px;
+        text-decoration: none;
+        color: inherit;
+        background: #fff;
+        transition: transform .08s ease, box-shadow .08s ease, border-color .08s ease;
+    }
+
+        .home-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(0,0,0,.08);
+            border-color: rgba(0,0,0,.18);
+        }
+
+    .home-card-title {
+        font-weight: 700;
+        margin-bottom: 4px;
+        font-size: 18px;
+    }
+</style>
+
+<div class="home-wrap">
+    <div class="home-panel">
+        <div class="text-center mb-3">
+            <div class="home-title">Öğrenci Otomasyon Sistemi</div>
+        </div>
+
+        <div class="home-grid">
+            <a class="home-card" asp-controller="Fakulte" asp-action="Index">
+                <div class="home-card-title">Fakülte</div>
+            </a>
+
+            <a class="home-card" asp-controller="Ders" asp-action="Index">
+                <div class="home-card-title">Ders</div>
+            </a>
+
+            <a class="home-card" asp-controller="Bolum" asp-action="Index">
+                <div class="home-card-title">Bölüm</div>
+            </a>
+
+            <a class="home-card" asp-controller="Ogrenci" asp-action="Index">
+                <div class="home-card-title">Öğrenci</div>
+            </a>
+
+            <a class="home-card" asp-controller="OgrenciDers" asp-action="Index">
+                <div class="home-card-title">Ders Atama</div>
+            </a>
+
+            <a class="home-card" asp-controller="Rapor" asp-action="Index">
+                <div class="home-card-title">Listeleme & Sorgular</div>
+            </a>
+
+            <a class="home-card" asp-controller="Notlar" asp-action="Index">
+                <div class="home-card-title">Not Girişi</div>
+            </a>
+
+        </div>
+    </div>
+</div>

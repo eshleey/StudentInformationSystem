@@ -1,0 +1,39 @@
+﻿@model List<StudentInformationSystem.Models.Fakulte>
+
+@{
+    ViewData["Title"] = "Fakülteler";
+}
+
+<h2>Fakülteler</h2>
+
+@if (TempData["Error"] is string err)
+{
+    <div class="alert alert-danger">@err</div>
+}
+
+<p>
+    <a class="btn btn-primary" asp-action="Create">Fakülte Ekle</a>
+</p>
+
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Fakülte Adı</th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var f in Model)
+        {
+            <tr>
+                <td>@f.FakulteID</td>
+                <td>@f.FakulteAd</td>
+                <td class="text-end">
+                    <a class="btn btn-sm btn-warning" asp-action="Edit" asp-route-id="@f.FakulteID">Düzenle</a>
+                    <a class="btn btn-sm btn-danger" asp-action="Delete" asp-route-id="@f.FakulteID">Sil</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

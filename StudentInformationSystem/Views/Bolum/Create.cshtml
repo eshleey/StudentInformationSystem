@@ -1,0 +1,32 @@
+﻿@model StudentInformationSystem.Models.Bolum
+
+@{
+    ViewData["Title"] = "Bölüm Ekle";
+}
+
+<h2>Bölüm Ekle</h2>
+
+<div class="row">
+    <div class="col-md-6">
+        <form asp-action="Create" method="post">
+            <div asp-validation-summary="All" class="text-danger"></div>
+
+            <div class="mb-3">
+                <label class="form-label">Fakülte</label>
+                <select class="form-select" asp-for="FakulteID" asp-items="ViewBag.FakulteID">
+                    <option value="">-- Seçiniz --</option>
+                </select>
+                <span asp-validation-for="FakulteID" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="BolumAd" class="form-label">Bölüm Adı</label>
+                <input asp-for="BolumAd" class="form-control" />
+                <span asp-validation-for="BolumAd" class="text-danger"></span>
+            </div>
+
+            <button class="btn btn-primary" type="submit">Kaydet</button>
+            <a class="btn btn-secondary" asp-action="Index">İptal</a>
+        </form>
+    </div>
+</div>

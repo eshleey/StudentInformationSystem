@@ -1,0 +1,35 @@
+﻿@{
+    ViewData["Title"] = "Ders Atama";
+}
+
+<h2>Ders Atama</h2>
+
+<div class="row">
+    <div class="col-md-6">
+        <form asp-action="Load" method="post">
+            <div asp-validation-summary="All" class="text-danger"></div>
+
+            <div class="mb-3">
+                <label class="form-label">Öğrenci</label>
+                <select class="form-select" name="ogrenciId" asp-items="ViewBag.OgrenciId">
+                    <option value="0">-- Seçiniz --</option>
+                </select>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Yıl</label>
+                <input class="form-control" type="number" name="yil" value="2025" min="2000" max="2100" />
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Yarıyıl</label>
+                <select class="form-select" name="yariyil">
+                    <option value="1">1 (Güz)</option>
+                    <option value="2">2 (Bahar)</option>
+                </select>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Devam</button>
+        </form>
+    </div>
+</div>

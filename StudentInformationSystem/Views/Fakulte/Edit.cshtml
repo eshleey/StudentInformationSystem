@@ -1,0 +1,26 @@
+﻿@model StudentInformationSystem.Models.Fakulte
+
+@{
+    ViewData["Title"] = "Fakülte Düzenle";
+}
+
+<h2>Fakülte Düzenle</h2>
+
+<div class="row">
+    <div class="col-md-6">
+        <form asp-action="Edit" method="post">
+            <div asp-validation-summary="All" class="text-danger"></div>
+
+            <input type="hidden" asp-for="FakulteID" />
+
+            <div class="mb-3">
+                <label asp-for="FakulteAd" class="form-label">Fakülte Adı</label>
+                <input asp-for="FakulteAd" class="form-control" />
+                <span asp-validation-for="FakulteAd" class="text-danger"></span>
+            </div>
+
+            <button class="btn btn-primary" type="submit">Kaydet</button>
+            <a class="btn btn-secondary" asp-action="Index">İptal</a>
+        </form>
+    </div>
+</div>

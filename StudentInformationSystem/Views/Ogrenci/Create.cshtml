@@ -1,0 +1,44 @@
+﻿@model StudentInformationSystem.Models.Ogrenci
+
+@{
+    ViewData["Title"] = "Öğrenci Ekle";
+}
+
+<h2>Öğrenci Ekle</h2>
+
+<div class="row">
+    <div class="col-md-6">
+        <form asp-action="Create" method="post">
+            <div asp-validation-summary="All" class="text-danger"></div>
+
+            <div class="mb-3">
+                <label asp-for="OgrenciID" class="form-label">Öğrenci No</label>
+                <input asp-for="OgrenciID" class="form-control" />
+                <span asp-validation-for="OgrenciID" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="Ad" class="form-label">Ad</label>
+                <input asp-for="Ad" class="form-control" />
+                <span asp-validation-for="Ad" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="Soyad" class="form-label">Soyad</label>
+                <input asp-for="Soyad" class="form-control" />
+                <span asp-validation-for="Soyad" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Bölüm</label>
+                <select class="form-select" asp-for="BolumID" asp-items="ViewBag.BolumID">
+                    <option value="0">-- Seçiniz --</option>
+                </select>
+                <span asp-validation-for="BolumID" class="text-danger"></span>
+            </div>
+
+            <button class="btn btn-primary" type="submit">Kaydet</button>
+            <a class="btn btn-secondary" asp-action="Index">İptal</a>
+        </form>
+    </div>
+</div>

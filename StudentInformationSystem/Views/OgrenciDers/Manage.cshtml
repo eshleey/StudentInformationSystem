@@ -1,0 +1,91 @@
+﻿@model List<StudentInformationSystem.Models.OgrenciDers>
+
+@{
+    ViewData["Title"] = "Ders Yönetimi";
+    var ogrenci = (StudentInformationSystem.Models.Ogrenci)ViewBag.Ogrenci;
+    short yil = (short)ViewBag.Yil;
+    byte yariyil = (byte)ViewBag.Yariyil;
+}
+
+<h2>Ders Yönetimi</h2>
+
+<div class="mb-3">
+    <div><strong>Öğrenci:</strong> @ogrenci.OgrenciID - @ogrenci.Ad @ogrenci.Soyad</div>
+    <div><strong>Fakülte/Bölüm:</strong> @ogrenci.Bolum?.Fakulte?.FakulteAd / @ogrenci.Bolum?.BolumAd</div>
+    <div><strong>Dönem:</strong> @yil / @yariyil</div>
+</div>
+
+<div class="row">
+    <div class="col-md-6">
+        <form asp-action="Add" method="post" class="d-flex gap-2">
+            <input type="hidden" name="ogrenciId" value="@ogrenci.OgrenciID" />
+            <input type="hidden" name="yil" value="@yil" />
+            <input type="hidden" name="yariyil" value="@yariyil" />
+
+            <select class="form-select" name="dersId" asp-items="ViewBag.DersList">
+                <option value="0">-- Ders seç --</option>
+            </select>
+
+            <button type="submit" class="btn btn-primary">Ekle</button>
+        </form>
+        <small class="text-muted">Listede sadece öğrencinin bölümüne ait ve henüz atanmış olmayan dersler gösterilir.</small>
+    </div>
+</div>
+
+<hr />
+
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>Ders</th>
+            <th class="text-end">İşlemler</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var k in Model)
+        {
+            <tr>
+                <td>@k.Ders?.DersAd</td>
+                <td class="text-end">
+                    <form asp-action="Delete" method="post" class="d-inline">
+                        <input type="hidden" name="ogrenciId" value="@ogrenci.OgrenciID" />
+                        <input type="hidden" name="yil" value="@yil" />
+                        <input type="hidden" name="yariyil" value="@yariyil" />
+                        <input type="hidden" name="dersId" value="@k.DersID" />
+                        <button type="submit" class="btn btn-sm btn-danger">Sil</button>
+                    </form>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+<h4 class="mt-4">Ders Değiştir</h4>
+
+<div class="row">
+    <div class="col-md-8">
+        <form asp-action="Change" method="post" class="d-flex gap-2">
+            <input type="hidden" name="ogrenciId" value="@ogrenci.OgrenciID" />
+            <input type="hidden" name="yil" value="@yil" />
+            <input type="hidden" name="yariyil" value="@yariyil" />
+
+            <select class="form-select" name="oldDersId">
+                <option value="0">-- Eski ders --</option>
+                @foreach (var k in Model)
+                {
+                    <option value="@k.DersID">@k.Ders?.DersAd</option>
+                }
+            </select>
+
+            <select class="form-select" name="newDersId" asp-items="ViewBag.DersList">
+                <option value="0">-- Yeni ders --</option>
+            </select>
+
+            <button type="submit" class="btn btn-warning">Değiştir</button>
+        </form>
+    </div>
+</div>
+
+<p class="mt-3">
+    <a class="btn btn-secondary" asp-action="Index">Başka öğrenci/dönem seç</a>
+</p>

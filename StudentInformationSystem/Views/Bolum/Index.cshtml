@@ -1,0 +1,41 @@
+﻿@model List<StudentInformationSystem.Models.Bolum>
+
+@{
+    ViewData["Title"] = "Bölümler";
+}
+
+<h2>Bölümler</h2>
+
+@if (TempData["Error"] is string err)
+{
+    <div class="alert alert-danger">@err</div>
+}
+
+<p>
+    <a class="btn btn-primary" asp-action="Create">Bölüm Ekle</a>
+</p>
+
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Bölüm</th>
+            <th>Fakülte</th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var b in Model)
+        {
+            <tr>
+                <td>@b.BolumID</td>
+                <td>@b.BolumAd</td>
+                <td>@b.Fakulte?.FakulteAd</td>
+                <td class="text-end">
+                    <a class="btn btn-sm btn-warning" asp-action="Edit" asp-route-id="@b.BolumID">Düzenle</a>
+                    <a class="btn btn-sm btn-danger" asp-action="Delete" asp-route-id="@b.BolumID">Sil</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

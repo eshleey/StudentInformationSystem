@@ -1,0 +1,32 @@
+﻿@model StudentInformationSystem.Models.Ders
+
+@{
+    ViewData["Title"] = "Yeni Ders";
+}
+
+<h2>Yeni Ders</h2>
+
+<div class="row">
+    <div class="col-md-6">
+        <form asp-action="Create" method="post">
+            <div asp-validation-summary="All" class="text-danger"></div>
+
+            <div class="mb-3">
+                <label class="form-label">Bölüm</label>
+                <select class="form-select" asp-for="BolumID" asp-items="ViewBag.BolumID">
+                    <option value="0">-- Seçiniz --</option>
+                </select>
+                <span asp-validation-for="BolumID" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="DersAd" class="form-label">Ders Adı</label>
+                <input asp-for="DersAd" class="form-control" />
+                <span asp-validation-for="DersAd" class="text-danger"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Kaydet</button>
+            <a asp-action="Index" class="btn btn-secondary">İptal</a>
+        </form>
+    </div>
+</div>

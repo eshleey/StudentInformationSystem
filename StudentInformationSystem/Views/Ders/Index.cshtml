@@ -1,0 +1,38 @@
+﻿@model List<StudentInformationSystem.Models.Ders>
+
+@{
+    ViewData["Title"] = "Dersler";
+}
+
+<h2>Dersler</h2>
+
+<p>
+    <a class="btn btn-primary" asp-action="Create">Yeni Ders Ekle</a>
+</p>
+
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>Ders ID</th>
+            <th>Ders Ad</th>
+            <th>Fakülte</th>
+            <th>Bölüm</th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.DersID</td>
+                <td>@item.DersAd</td>
+                <td>@item.Bolum?.Fakulte?.FakulteAd</td>
+                <td>@item.Bolum?.BolumAd</td>
+                <td class="text-end">
+                    <a class="btn btn-sm btn-warning" asp-action="Edit" asp-route-id="@item.DersID">Düzenle</a>
+                    <a class="btn btn-sm btn-danger" asp-action="Delete" asp-route-id="@item.DersID">Sil</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

@@ -1,0 +1,50 @@
+﻿@{
+    ViewData["Title"] = "Öğrenci Dersleri";
+    var rows = ViewBag.Rows as List<StudentInformationSystem.ViewModels.StudentCoursesRowVM>;
+}
+
+<h2>Öğrenci numarasına göre dersleri listele</h2>
+
+<form method="post">
+    @Html.AntiForgeryToken()
+
+    <div asp-validation-summary="All" class="text-danger"></div>
+
+    <div class="mb-3" style="max-width:520px;">
+        <label class="form-label">Öğrenci</label>
+        <select class="form-select" name="ogrenciId" asp-items="ViewBag.OgrenciId">
+            <option value="0">-- Seçiniz --</option>
+        </select>
+    </div>
+
+    <button class="btn btn-primary" type="submit">Listele</button>
+    <a class="btn btn-secondary" asp-action="Index">Geri</a>
+</form>
+
+@if (rows is not null && rows.Any())
+{
+    <hr />
+    <div class="table-responsive">
+        <table class="table table-sm table-striped">
+            <thead>
+                <tr>
+                    <th>Dönem</th>
+                    <th>Ders</th>
+                    <th>Vize</th>
+                    <th>Final</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var r in rows)
+                {
+                    <tr>
+                        <td>@r.Yil / @r.Yariyil</td>
+                        <td>@r.DersAd</td>
+                        <td>@(r.Vize?.ToString() ?? "-")</td>
+                        <td>@(r.Final?.ToString() ?? "-")</td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+}
